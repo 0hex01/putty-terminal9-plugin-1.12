@@ -27,7 +27,7 @@ first tab. Keystrokes are forwarded to the embedded plug.
 
 ## Install
 
-On Kodachi and Debian 13, Terminal9 3.1 asks for sudo authentication during installation and on each launch. Run the same `plugin` command again to repair missing files.
+On Kodachi and Debian 13, Terminal9 3.1 and later ask for sudo authentication during installation and on each launch. Run the same `plugin` command again to repair missing files.
 
 Install the plugin in Terminal9 by running the `plugin` command with the
 path to `putty-terminal9.bash` inside any Terminal9 pane:
