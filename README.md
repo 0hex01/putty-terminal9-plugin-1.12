@@ -1,7 +1,7 @@
 Plugin created by **0hex01 (Michael McClure)**. PuTTY is written and maintained by
 [Simon Tatham](https://www.chiark.greenend.org.uk/~sgtatham/).
 
-# putty-terminal9 1.7
+# putty-terminal9 1.8
 
 Embeds the real `putty` program inside
 [Terminal9](https://terminal9.neocities.org) panes via XEmbed, implemented as a
@@ -33,7 +33,7 @@ Install the plugin in Terminal9 by running the `plugin` command with the
 path to `putty-terminal9.bash` inside any Terminal9 pane:
 
 ```
-sudo -k && plugin ~/CascadeProjects/terminal9-kodachi/putty-terminal9-plugin-1.7/putty-terminal9.bash
+sudo -k && plugin ~/CascadeProjects/terminal9-kodachi/putty-terminal9-plugin-1.8/putty-terminal9.bash
 ```
 
 That copies the loader to persistent user storage, builds and installs
