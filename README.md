@@ -33,7 +33,7 @@ Install the plugin in Terminal9 by running the `plugin` command with the
 path to `putty-terminal9.bash` inside any Terminal9 pane:
 
 ```
-sudo -k && plugin ~/CascadeProjects/terminal9-kodachi/putty-terminal9-plugin-1.8/putty-terminal9.bash
+sudo -k && plugin putty-terminal9-plugin-1.8/putty-terminal9.bash
 ```
 
 That copies the loader to persistent user storage, builds and installs
@@ -61,7 +61,7 @@ sudo -k && plugin "$(npm root -g)/@0hex01/putty-terminal9-plugin/putty-terminal9
 To install the standalone version, run the .deb installer:
 
 ```
-sudo dpkg -i putty-terminal9_1.7_amd64.deb
+sudo dpkg -i putty-terminal9_1.8_amd64.deb
 putty-terminal9
 ```
 
