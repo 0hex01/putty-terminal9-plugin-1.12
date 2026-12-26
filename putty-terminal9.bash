@@ -30,7 +30,7 @@ _terminal9_putty_plugin_dir=$(
     cd -- "$_terminal9_putty_plugin_dir" 2>/dev/null && pwd -P
 )
 [[ -n $_terminal9_putty_plugin_dir ]] ||
-    _terminal9_putty_plugin_dir=$HOME/CascadeProjects/putty-terminal9-plugin-1.7
+    _terminal9_putty_plugin_dir=$HOME/CascadeProjects/putty-terminal9-plugin-1.8
 unset _terminal9_putty_plugin_source
 
 _terminal9_putty_resolve_root() {
@@ -39,8 +39,8 @@ _terminal9_putty_resolve_root() {
     for candidate in \
         "${PUTTY_TERMINAL_PLUGIN_ROOT:-}" \
         "$_terminal9_putty_plugin_dir" \
-        "$HOME/CascadeProjects/terminal9-kodachi/putty-terminal9-plugin-1.7" \
-        "$HOME/CascadeProjects/putty-terminal9-plugin-1.7"; do
+        "$HOME/CascadeProjects/terminal9-kodachi/putty-terminal9-plugin-1.8" \
+        "$HOME/CascadeProjects/putty-terminal9-plugin-1.8"; do
         [[ -n $candidate ]] || continue
         [[ $candidate -ef $installed ]] && continue
         if [[ -f $candidate/putty-terminal9.c &&
@@ -101,13 +101,14 @@ _terminal9_putty_write_cleanup_manifest() {
     temporary=$(mktemp "$plugin_dir/.putty-terminal-cleanup.XXXXXX") || return 1
     {
         printf 'terminal9-plugin-cleanup-v1\n'
-        printf '# version 1.7\n'
+        printf '# version 1.8\n'
         printf 'file putty-terminal9.so\n'
         printf 'file putty-terminal9-app\n'
         printf 'file putty\n'
         printf 'file putty-test-server.py\n'
         printf 'file putty-localdemo\n'
         printf 'data putty-terminal9\n'
+        printf 'homefile .putty/sessions/localdemo\n'
     } > "$temporary" &&
         mv -f -- "$temporary" "$manifest" || {
             rm -f -- "$temporary"
