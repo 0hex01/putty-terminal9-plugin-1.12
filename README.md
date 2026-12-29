@@ -1,7 +1,7 @@
 Plugin created by **0hex01 (Michael McClure)**. PuTTY is written and maintained by
 [Simon Tatham](https://www.chiark.greenend.org.uk/~sgtatham/).
 
-# putty-terminal9 1.11
+# putty-terminal9 1.12
 
 The preferred method of install is adding the apt repo and installing from it directly:
 

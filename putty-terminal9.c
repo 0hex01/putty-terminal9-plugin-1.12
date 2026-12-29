@@ -1472,7 +1472,21 @@ static GtkWidget *create_window_widget(const Terminal9NativeHostV1 *host,
                                        gpointer *instance_data,
                                        GError **error)
 {
-    (void)private_mode; (void)error;
+    (void)private_mode;
+    /* Session tabs are GtkSocket XEmbed hosts — X11 only. On any other
+     * backend fail cleanly: the host shows this as the window error and
+     * no Xlib call is ever reached. */
+    if (!GDK_IS_X11_DISPLAY(gdk_display_get_default())) {
+        const gchar *backend =
+            (host->struct_size > offsetof(Terminal9NativeHostV1,
+                                          display_backend) &&
+             host->display_backend)
+                ? host->display_backend() : "unknown";
+        g_set_error(error, g_quark_from_static_string("putty-terminal9"), 0,
+                    "putty-terminal9 requires an X11 display for XEmbed "
+                    "(current backend: %s).", backend);
+        return NULL;
+    }
     g_log_set_writer_func(t9_gdk_log_filter, NULL, NULL);
     t9_setup_window_controls(window, NULL, NULL, NULL);
     gtk_window_maximize(GTK_WINDOW(window));
