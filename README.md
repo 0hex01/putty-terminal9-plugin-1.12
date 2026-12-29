@@ -9,6 +9,7 @@ The preferred method of install is adding the apt repo and installing from it di
 # Adds the 0hex01 repo: signing key, stable + unstable sources, apt update.
 curl -fsSL https://0hex01.github.io/0hex01-apt-repo/install.sh | sudo bash
 sudo apt install terminal9-putty-plugin
+apt search 0hex01   # find terminal9 and the plugin packages
 ```
 
 Embeds the real `putty` program inside
