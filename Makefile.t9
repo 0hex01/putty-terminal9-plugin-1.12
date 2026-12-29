@@ -6,7 +6,7 @@
 # Usage:   make -f Makefile.t9          (plugin + standalone app)
 #          make -f Makefile.t9 install  (into ~/.config/terminal9/plugins)
 
-VERSION := 1.9
+VERSION := 1.11
 PUTTY_DIR ?= $(if $(wildcard putty/build/putty),putty,$(HOME)/CascadeProjects/putty)
 
 CC      := gcc

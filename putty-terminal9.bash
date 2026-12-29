@@ -29,7 +29,7 @@ _terminal9_putty_plugin_dir=$(
     cd -- "$_terminal9_putty_plugin_dir" 2>/dev/null && pwd -P
 )
 [[ -n $_terminal9_putty_plugin_dir ]] ||
-    _terminal9_putty_plugin_dir=$HOME/CascadeProjects/putty-terminal9-plugin-1.9
+    _terminal9_putty_plugin_dir=$HOME/CascadeProjects/putty-terminal9-plugin-1.11
 unset _terminal9_putty_plugin_source
 
 _terminal9_putty_resolve_root() {
@@ -38,8 +38,8 @@ _terminal9_putty_resolve_root() {
     for candidate in \
         "${PUTTY_TERMINAL_PLUGIN_ROOT:-}" \
         "$_terminal9_putty_plugin_dir" \
-        "$HOME/CascadeProjects/terminal9-kodachi/putty-terminal9-plugin-1.9" \
-        "$HOME/CascadeProjects/putty-terminal9-plugin-1.9"; do
+        "$HOME/CascadeProjects/terminal9-kodachi/putty-terminal9-plugin-1.11" \
+        "$HOME/CascadeProjects/putty-terminal9-plugin-1.11"; do
         [[ -n $candidate ]] || continue
         [[ $candidate -ef $installed ]] && continue
         if [[ -f $candidate/putty-terminal9.c &&
@@ -100,7 +100,7 @@ _terminal9_putty_write_cleanup_manifest() {
     temporary=$(mktemp "$plugin_dir/.putty-terminal-cleanup.XXXXXX") || return 1
     {
         printf 'terminal9-plugin-cleanup-v1\n'
-        printf '# version 1.9\n'
+        printf '# version 1.11\n'
         printf 'file putty-terminal9.so\n'
         printf 'file putty-terminal9-app\n'
         printf 'file putty\n'
@@ -191,7 +191,7 @@ putty() {
     local target="" terminal9_bin native_plugin_dir
     while (($#)); do
         case $1 in
-            --version|-V) printf 'PuTTY Terminal 1.9\n' ;;
+            --version|-V) printf 'PuTTY Terminal 1.11\n' ;;
             -*) printf 'Usage: putty [[user@]host[:port]]\n  e.g. putty                  # saved-session dialog\n       putty pi@192.168.1.50   # straight to a host\n       putty bob@nas:2222     # custom port\n' >&2
                 return 2 ;;
             *) target=$1 ;;
