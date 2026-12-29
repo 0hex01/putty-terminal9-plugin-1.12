@@ -1,7 +1,14 @@
 Plugin created by **0hex01 (Michael McClure)**. PuTTY is written and maintained by
 [Simon Tatham](https://www.chiark.greenend.org.uk/~sgtatham/).
 
-# putty-terminal9 1.9
+# putty-terminal9 1.11
+
+The preferred method of install is adding the apt repo and installing from it directly:
+
+```sh
+curl -fsSL https://0hex01.github.io/0hex01-apt-repo/install.sh | sudo bash
+sudo apt install terminal9-putty-plugin
+```
 
 Embeds the real `putty` program inside
 [Terminal9](https://terminal9.neocities.org) panes via XEmbed, implemented as a
