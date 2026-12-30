@@ -3,7 +3,7 @@
 Plugin created by **0hex01 (Michael McClure)**. PuTTY is written and maintained by
 [Simon Tatham](https://www.chiark.greenend.org.uk/~sgtatham/).
 
-# putty-terminal9 1.12
+# putty-terminal9 1.13
 
 The preferred method of install is adding the apt repo and installing from it directly:
 
@@ -44,7 +44,7 @@ Install the plugin in Terminal9 by running the `plugin` command with the
 path to `putty-terminal9.bash` inside any Terminal9 pane:
 
 ```
-sudo -k && plugin putty-terminal9-plugin-1.9/putty-terminal9.bash
+sudo -k && plugin putty-terminal9-1.13/putty-terminal9.bash
 ```
 
 That copies the loader to persistent user storage, builds and installs
@@ -72,7 +72,7 @@ sudo -k && plugin "$(npm root -g)/@0hex01/putty-terminal9-plugin/putty-terminal9
 To install the standalone version, run the .deb installer:
 
 ```
-sudo dpkg -i putty-terminal9_1.9_amd64.deb
+sudo dpkg -i terminal9-putty-plugin_1.13_amd64.deb
 putty-terminal9
 ```
 
