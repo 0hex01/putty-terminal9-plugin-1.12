@@ -1,3 +1,5 @@
+![Truck-kun OutRun](truck-kun-outrun.jpg)
+
 Plugin created by **0hex01 (Michael McClure)**. PuTTY is written and maintained by
 [Simon Tatham](https://www.chiark.greenend.org.uk/~sgtatham/).
 
