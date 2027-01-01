@@ -1,4 +1,4 @@
-![banner](https://raw.githubusercontent.com/0hex01/terminal9/main/.github/banner2.svg)
+![banner](.github/banner.svg)
 
 Plugin created by **0hex01 (Michael McClure)**. PuTTY is written and maintained by
 [Simon Tatham](https://www.chiark.greenend.org.uk/~sgtatham/).
@@ -144,4 +144,4 @@ THE SOFTWARE.
 </pre>
 </div>
 
-![banner](https://raw.githubusercontent.com/0hex01/terminal9/main/.github/banner2.svg)
+![banner](.github/banner.svg)
